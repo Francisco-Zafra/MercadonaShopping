@@ -1,0 +1,57 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "merca list",
+      "intents": [
+        {
+          "name": "AddProductIntent",
+          "slots": [
+            {
+              "name": "producto",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "anade {producto}",
+            "mete {producto} en la lista",
+            "agrega {producto}",
+            "pon {producto} en la compra",
+            "anade {producto} a la lista"
+          ]
+        },
+        {
+          "name": "ListProductsIntent",
+          "slots": [],
+          "samples": [
+            "que tengo en la lista",
+            "lee mi lista",
+            "dime mi lista de la compra",
+            "que hay en la lista"
+          ]
+        },
+        {
+          "name": "ClearListIntent",
+          "slots": [],
+          "samples": [
+            "vacia la lista",
+            "borra la lista",
+            "limpia la lista de la compra",
+            "elimina toda la lista"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        }
+      ]
+    }
+  }
+}
